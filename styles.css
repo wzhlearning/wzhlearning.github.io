@@ -67,7 +67,8 @@ h2 { color: #3d4246; font-size: 25px; line-height: 1.4; font-weight: 700; margin
 .venue-badge { position: absolute; z-index: 1; top: 8px; left: -7px; padding: 2px 11px; background: #00369f; color: #fff; font-size: 12px; line-height: 1.7; pointer-events: none; }
 .venue-tag { color: var(--ink); font-weight: 700; font-size: 12px; }
 .with-image .venue-tag { display: none; }
-.publication h3 { font-size: 16px; font-weight: 700; line-height: 1.55; margin: 5px 0 8px; overflow-wrap: anywhere; }
+.accepted-tag { display: inline-block; padding: 1px 7px; border-radius: 3px; background: #eef4fb; color: var(--blue); font-size: 11px; font-weight: 700; }
+.publication h3 { color: var(--blue); font-size: 16px; font-weight: 700; line-height: 1.55; margin: 5px 0 8px; overflow-wrap: anywhere; }
 .publication h3 a { color: var(--blue); }
 .authors { margin: 0 0 5px; font-size: 14px; line-height: 1.7; }
 .authors strong { text-decoration: underline; text-underline-offset: 3px; }
